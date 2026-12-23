@@ -5,7 +5,7 @@ class Solution {
             sum+=i;
         }
         int k=(nums.length*(nums.length+1))/2;
-        int y=k-sum;
-        return y;
+        int pp=k-sum;
+        return pp;
     }
 }
